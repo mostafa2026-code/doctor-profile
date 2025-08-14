@@ -22,8 +22,7 @@ class DoctorProfile extends StatelessWidget {
       body: Column(
         children: [
           Container(
-            margin: EdgeInsets.all(5),
-
+            margin: EdgeInsets.all(10),
             child: Row(
               children: [
                 ClipOval(
@@ -34,19 +33,22 @@ class DoctorProfile extends StatelessWidget {
                     fit: BoxFit.cover,
                   ),
                 ),
+                SizedBox(width: 10),
                 Container(
+                  margin: EdgeInsets.all(10),
                   child: Column(
                     mainAxisAlignment: MainAxisAlignment.start,
+                    crossAxisAlignment: CrossAxisAlignment.start,
                     children: [
                       Text(
-                        "Dr.mostafa abdelrahim ibrahim",
+                        "Dr. sayed abdul-aziz",
                         style: TextStyle(
-                          fontSize: 10,
+                          fontSize: 15,
                           color: Colors.blueAccent,
                           fontWeight: FontWeight.bold,
                         ),
                       ),
-                      Text("second grade student"),
+                      Text("Ophthalmologist"),
                       Row(
                         children: [
                           Icon(Icons.star, color: Colors.amberAccent),
@@ -55,7 +57,11 @@ class DoctorProfile extends StatelessWidget {
                       ),
                       Row(
                         mainAxisAlignment: MainAxisAlignment.start,
-                        children: [Icon(Icons.phone), Icon(Icons.phone)],
+                        children: [
+                          Icon(Icons.phone),
+                          SizedBox(width: 10),
+                          Icon(Icons.phone),
+                        ],
                       ),
                     ],
                   ),
@@ -64,12 +70,14 @@ class DoctorProfile extends StatelessWidget {
             ),
           ),
           Container(
+            margin: EdgeInsets.all(10),
             child: Column(
               mainAxisAlignment: MainAxisAlignment.start,
+              crossAxisAlignment: CrossAxisAlignment.start,
               children: [
-                Text("About",),
+                Text("About", style: TextStyle(fontSize: 20)),
                 Text(
-                  "a second grade student faculty of medicine in assiut university ",
+                  "professor of opthalmology , former head of opthalmology , assiut university ",
                 ),
               ],
             ),
@@ -105,14 +113,14 @@ class DoctorProfile extends StatelessWidget {
               ],
             ),
           ),
-          Container( 
-          
-            child:Column(
+          Container(
+            margin: EdgeInsets.all(10),
+            child: Column(
               mainAxisAlignment: MainAxisAlignment.start,
-              children: [
-              
-              Text("contact info")
-            ],) ),
+              crossAxisAlignment: CrossAxisAlignment.start,
+              children: [Text("contact info")],
+            ),
+          ),
           Container(
             margin: EdgeInsets.all(10),
             padding: EdgeInsets.all(10),
@@ -120,6 +128,9 @@ class DoctorProfile extends StatelessWidget {
             decoration: BoxDecoration(
               color: Color(0xFFE3F2FD),
               borderRadius: BorderRadius.circular(10),
+              border: Border(
+                bottom: BorderSide(color: Colors.black87, width: 3),
+              ),
             ),
             child: Column(
               children: [
@@ -166,7 +177,6 @@ class DoctorProfile extends StatelessWidget {
               color: Colors.blue,
               borderRadius: BorderRadius.circular(10),
             ),
-
             child: Center(child: Text("book an appointment")),
           ),
         ],
